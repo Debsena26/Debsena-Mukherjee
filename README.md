@@ -2,7 +2,7 @@ Hi, I'm Debsena Mukherjee 👋
 
 🎓 Education
 
-- School: National High School
+- School: Lions Vidya Mandir
 - College: Bhawanipur Global Campus
 - Course: BBA General
 - Current Year: First Year
@@ -44,5 +44,5 @@ To develop my knowledge and practical skills in the field of business management
 📌 Personal Details
 
 - Name: Debsena Mukherjee
-- Age: [To be added]
+- Age: 18
 - Location: Kolkata, West Bengal
